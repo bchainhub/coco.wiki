@@ -1,5 +1,5 @@
-## [Home]()
-## [Documentation]()
+## [Home](/home)
+## [Documentation](/documentation)
 ### [Overview]()
 * [Start]()
 * [Classes]()
