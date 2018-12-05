@@ -69,3 +69,5 @@
 ### [Effects](effects)
 * [Effects](effects-effects)
 * [Filters](effects-filters)
+* [Emoji](effects-emoji)
+* [Kaomoji](effects-kaomoji)
