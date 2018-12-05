@@ -4,7 +4,7 @@ On-line help for your development with COCO
 ## [🌝 Overview](overview)
 > An overview about COCO CSS platform
 
-## [🌈 Customize](customize)
+## [🎨 Customize](customize)
 > Modify theme with your own variables
 
 ## [🔩 Modifiers](modifiers)
