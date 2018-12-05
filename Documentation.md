@@ -11,7 +11,7 @@ On-line help for your development with COCO
 > Naming models designed for easy understanding
 
 ## [🧮 Columns](columns)
-> Flexbox powered colmn arragment
+> Flexbox powered column arragment
 
 ## [🧱 Layout](layout)
 > Design website with responsible and special classes
