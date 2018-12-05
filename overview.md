@@ -1,23 +1,23 @@
 # Overview
 An overview about COCO CSS platform
 
-## [🛶 Start](overview)
+## [🛶 Start](overview-start)
 > Starting with COCO CSS platform
 
-## [🧩 Classes](customize)
+## [🧩 Classes](overview-classes)
 > Collection of CSS classes
 
-## [🔩 Modularity](modifiers)
+## [🔩 Modularity](overview-modularity)
 > Import module you need
 
-## [🚟 Responsivness](columns)
+## [🚟 Responsivness](overview-responsivness)
 > Responsive for any device
 
-## [🎨 Colors](layout)
+## [🎨 Colors](overview-colors)
 > Colors for your style
 
-## [⌨️ Functions](form)
+## [⌨️ Functions](overview-functions)
 > Utility functions to calculate colors and other values
 
-## [📦 Mixins](elements)
+## [📦 Mixins](overview-mixins)
 > Utility mixins for custom elements and responsive helpers
