@@ -24,3 +24,6 @@ On-line help for your development with COCO
 
 ## [🗃 Components](components)
 > Advanced multi-part components with lots of possibilities
+
+## [🧼 Effects](effects)
+> Advanced most usefull efects for your needs
