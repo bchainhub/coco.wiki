@@ -1,5 +1,5 @@
 # Columns
-Flexbox powered colmn arragment
+Flexbox powered column arragment
 
 ## [📏 Basics](columns-basics)
 > A simple way to build responsive columns
