@@ -1,5 +1,5 @@
 # Layout
-Design the structure of your webpage with these CSS classes
+Design website with responsible and special classes
 
 ## [📦 Container](layout-container)
 > A simple container to center your content horizontally
