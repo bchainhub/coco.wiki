@@ -15,3 +15,6 @@ Modify theme with your own variables
 
 ## [🧰 With webpack](customize-webpack)
 > Use webpack
+
+## [🧪 With Jekyll](customize-jekyll)
+> Use with Jekyll and on Github pages
