@@ -14,6 +14,7 @@
 * [With node-sass](customize-node-sass)
 * [With Sass CLI](customize-sass-cli)
 * [With webpack](customize-webpack)
+* [With Jekyll](customize-jekyll)
 ### [Modifiers](modifiers)
 * [Syntax](modifiers-syntax)
 * [Helpers](modifiers-helpers)
