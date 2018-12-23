@@ -45,7 +45,7 @@ import 'coco/dist/css/coco.min.css'
 
 #### SASS version
 ```sh
-import 'coco/dist/css/coco.sass'
+import 'coco/style/coco.sass'
 ```
 
 ## Customize distribution
