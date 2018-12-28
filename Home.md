@@ -11,7 +11,7 @@
 #### NPM
 
 ```sh
-npm install CryptoHub-place/coco#master
+npm install CryptoHub-place/coco#master --save
 ```
 
 ---
@@ -27,30 +27,59 @@ yarn add https://github.com/CryptoHub-place/coco
 #### Bower
 
 ```sh
-bower install https://github.com/CryptoHub-place/coco#master
+bower install https://github.com/CryptoHub-place/coco#master --save
 ```
 
 ### Import
 After installation, you can import the CSS file into your project using this snippet:
 
 #### Normal CSS version
-```sh
-import 'coco/dist/css/coco.css'
+```css
+@import 'coco/dist/css/coco.css'
 ```
 
 #### Minified CSS version
-```sh
-import 'coco/dist/css/coco.min.css'
+```css
+@import 'coco/dist/css/coco.min.css'
 ```
 
 #### SASS version
+```css
+@import 'coco/dist/sass/coco.sass'
+```
+
+#### SCSS version
+```css
+@import 'coco/dist/scss/coco.scss'
+```
+### Linking
+You can install and connect node_modules distribution with symbolic link for various platforms. Such as:
+
+#### Meteor
+Note: install meteor plug-in first [fourseven:scss](https://atmospherejs.com/fourseven/scss)
 ```sh
-import 'coco/style/coco.sass'
+meteor add fourseven:scss
+meteor npm install CryptoHub-place/coco#master --save
+ls -s ../node_modules/coco/dist/scss imports/coco
+```
+> client/styles/main.scss
+```css
+@import "{}/imports/coco/coco.scss";
+```
+
+#### Jekyll aka Github pages :octocat:
+```sh
+npm install CryptoHub-place/coco#master --save
+ls -s ../node_modules/coco/dist/sass _sass/coco
+```
+> css/styles.sass
+```css
+@import "coco/coco.scss"
 ```
 
 ## Customize distribution
 
-COCO is a **CSS** framework. Output is a single CSS file [coco.css](https://github.com/CryptoHub-place/coco/blob/master/dist/coco.css) or SASS distribution.
+COCO is a **CSS** framework. Output is a single CSS file [coco.css](https://github.com/CryptoHub-place/coco/blob/master/dist/css/coco.css) or SASS distribution.
 
 You can either use that file, "out of the box", or download the Sass source files to customize the variables.
 
@@ -81,6 +110,8 @@ $input-shadow: none
 // Import the rest of COCO
 @import "style/coco.sass"
 ```
+
+You can found default variables in [dist/default/vars.scss](https://github.com/CryptoHub-place/coco/blob/master/dist/default/vars.scss)
 
 ## Get started
 
